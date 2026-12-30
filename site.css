@@ -1,7 +1,7 @@
 @font-face{font-family:B;src:url(font/r.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:B;src:url(font/s.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:K;src:url(font/d.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--ink:#12151c;--mid:#525b6b;--paper:#f4f6fa;--line:#d3dae5;--red:#d81f28;--amber:#f0a020;--green:#1a9a68;--night:#0e1525;--night-t:#b7c0d3;--v:var(--red)}
+:root{--ink:#12151c;--mid:#525b6b;--paper:#f4f6fa;--line:#d3dae5;--red:#d81f28;--amber:#f0a020;--green:#1a9a68;--night:#0e1525;--night-t:#b7c0d3;--v:var(--red);--r:0deg;--m:url(img/oil-pressure.png)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--paper);color:var(--ink);font:400 18px/1.6 B,system-ui,sans-serif}
 h1,h2,h3{font-family:K,"Arial Narrow",sans-serif;font-weight:600;line-height:1.04;text-wrap:balance;letter-spacing:-.005em}
